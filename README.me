@@ -1,0 +1,156 @@
+📦 Collectible Inventory Manager
+
+A Java-based desktop application for managing collectibles such as Books, Cars, Paintings, and Jewellery.
+The system allows users to create, edit, delete, view, sort, and analyse items with full CSV persistence.
+
+⭐ Key Features
+
+Add new collectible items (Book, Car, Painting, Jewellery)
+
+Edit existing items and update information
+
+Delete items safely with confirmation
+
+Sort items by:
+
+ID
+
+Starting Price
+
+View detailed item information with calculated middle-year estimate
+
+Load inventory automatically from CSV
+
+Save updated inventory back to CSV (output_inventory.csv)
+
+Generate a full statistics report including:
+
+Oldest item
+
+Newest item
+
+Middle-year calculations
+
+Top 3 items by year-difference
+
+Average & standard deviation of price
+
+Condition breakdown
+
+Includes two automated tests:
+
+Top-3 Year Difference Unit Test
+
+Global System Test
+
+🏗️ Project Structure
+src/
+ ├── GUI/
+ │   ├── SwingMain.java
+ │   ├── MainFrame.java
+ │   ├── AddItemDialog.java
+ │   └── HintTextField.java
+ ├── model/
+ │   ├── Collectible.java
+ │   ├── Book.java
+ │   ├── Car.java
+ │   ├── Painting.java
+ │   ├── Jewellery.java
+ │   ├── InventoryList.java
+ │   └── YearEstimate.java
+ └── Test/
+     ├── Top3YearDiffQuickTest.java
+     └── GlobalSystemTest.java
+
+🚀 Running the Application
+1️⃣ Compile the project
+javac src/**/*.java
+
+2️⃣ Run the application
+java GUI.SwingMain
+
+💾 CSV File Format
+
+Each row represents one collectible.
+General structure:
+
+type,id,owner,condition,price,lowYear,highYear,extra1,extra2,extra3,extra4,extra5
+
+
+Examples:
+
+Book,B001,Sam,MINT,120,1950,1960,The Hobbit,Tolkien,First,Fantasy
+Car,C014,Alex,RESTORED,5400,1999,2005,Toyota,Corolla,true
+Painting,P011,Sarah,MINT,3000,1890,1900,Sunset,Picasso,Abstract,40,30
+Jewellery,J008,Emma,NEEDS_RESTORATION,900,1920,1930,Ring,Gold,Diamond
+
+📊 Statistics Report
+
+The system outputs statistics_report.txt containing:
+
+Total number of items
+
+Oldest and newest items
+
+Middle estimate year
+
+Top 3 items by year difference
+
+Average price
+
+Standard deviation
+
+Condition breakdown
+
+🧪 Tests Included
+✔ Top 3 Year Difference Test
+
+Validates sorting by year difference algorithm.
+
+✔ Global System Test
+
+Checks:
+
+Add item
+
+Sorting
+
+Editing
+
+Deleting
+
+Saving
+
+Loading
+
+Statistics generation
+
+🔧 Technologies Used
+
+Java 17
+
+Swing / AWT
+
+OOP principles
+
+Comparator-based sorting
+
+File I/O (CSV reading + writing)
+
+📌 Future Enhancements
+
+Search functionality
+
+Import/export JSON
+
+Images for items
+
+Undo/redo support
+
+Dark mode UI
+
+👤 Author
+
+Shreyash Mane
+MSc Data Science
+Heriot-Watt University

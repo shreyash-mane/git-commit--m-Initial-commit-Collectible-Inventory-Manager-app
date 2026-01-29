@@ -1,0 +1,22 @@
+# Java
+*.class
+*.jar
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Build folders
+bin/
+out/
+
+# Temporary
+*.tmp
+
+# CSV output files
+output_inventory.csv
+statistics_report.txt
