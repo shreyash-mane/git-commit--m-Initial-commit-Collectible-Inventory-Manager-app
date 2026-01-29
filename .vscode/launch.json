@@ -1,0 +1,40 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "SwingMain",
+            "request": "launch",
+            "mainClass": "GUI.SwingMain",
+            "projectName": "21sf_cw_code_sm4044_b88a26c7"
+        },
+        {
+            "type": "java",
+            "name": "GlobalSystemTest",
+            "request": "launch",
+            "mainClass": "Test.GlobalSystemTest",
+            "projectName": "SoftwareEngineerJavaCW_a4b7063b"
+        },
+        {
+            "type": "java",
+            "name": "Top3YearDiffQuickTest",
+            "request": "launch",
+            "mainClass": "Test.Top3YearDiffQuickTest",
+            "projectName": "SoftwareEngineerJavaCW_a4b7063b"
+        },
+        {
+            "type": "java",
+            "name": "SwingMain",
+            "request": "launch",
+            "mainClass": "GUI.SwingMain",
+            "projectName": "SoftwareEngineerJavaCW_a4b7063b"
+        },
+        {
+            "type": "java",
+            "name": "Run JavaFX Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "vmArgs": "--module-path C:/Users/dell/Downloads/openjfx-25.0.1_windows-x64_bin-sdk/javafx-sdk-25.0.1/lib --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}

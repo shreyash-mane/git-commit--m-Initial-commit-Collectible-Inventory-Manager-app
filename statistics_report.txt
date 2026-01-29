@@ -1,0 +1,19 @@
+--- Statistics Report ---
+
+Total items: 10
+
+Oldest item (LOW YEAR): ID: PT01, Owner: Alice, Condition: MINT, Starting price: 500.0, Title: Starry Night, Artist: Van Gogh, Style: Post-Impressionism, Width: 40.0, Height: 30.0
+  Middle estimate year: 1855
+
+Newest item (HIGH YEAR): ID: BK01, Owner: John, Condition: MINT, Starting price: 40.0, Title: The Hobbit, Author: J.R.R. Tolkien, Edition: First, Genre: Unknown
+  Middle estimate year: 1997
+
+Top 3 items by year estimate difference:
+  ID: JW01, Owner: Sara, Condition: MINT, Starting price: 1200.0, Type: ring, Material: gold, Gem: diamond  (diff = 30 years)
+  ID: PT02, Owner: Ben, Condition: NEEDS_RESTORATION, Starting price: 350.0, Title: The Scream, Artist: Edvard Munch, Style: Expressionism, Width: 40.0, Height: 30.0  (diff = 25 years)
+  ID: JW02, Owner: Emma, Condition: NEEDS_RESTORATION, Starting price: 5000.0, Type: necklace, Material: silver, Gem: ruby  (diff = 20 years)
+
+Average starting price: 2303.2
+Std deviation price: 2328.3119979933963
+
+Condition breakdown: Mint: 6, Restored: 2, Needs Restoration: 2
